@@ -128,7 +128,7 @@ def generate_launch_description():
             spawn_entity,
             slam_launch,
             nav2_include,
-            # robot_localization_node,
+            robot_localization_node,
 
             # RViz2
             Node(
