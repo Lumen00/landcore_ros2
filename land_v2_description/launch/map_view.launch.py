@@ -51,7 +51,7 @@ def generate_launch_description():
             ),
         ]
     )
-    urdf_path = os.path.join(get_package_share_directory('land_description'), 'urdf', 'land_description.urdf.xacro')
+    urdf_path = os.path.join(get_package_share_directory('land_v2_description'), 'urdf', 'Land_V2_Assembly.urdf.xacro')
     robot_description = {'robot_description': xacro.process_file(urdf_path).toxml()}
 
     robot_state_publisher = Node(

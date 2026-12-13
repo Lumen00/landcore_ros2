@@ -233,6 +233,17 @@
     <limit effort="100.0" velocity="1.00"/>
   </joint>
 
+  <!-- Match kinematics.wheels_radius in controllers.yaml -->
+  <xacro:property name="wheel_radius" value="0.04"/>
+
+  <link name="base_footprint"/>
+
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="-0.0415 -0.0027 ${wheel_radius + 0.082475}" rpy="0 0 0"/>
+  </joint>
+
   <ros2_control name="MecanumHardware" type="system">
         <hardware>
             <plugin>land_v2_description/MecanumSystemHardware</plugin>
