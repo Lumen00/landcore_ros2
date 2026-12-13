@@ -1,11 +1,11 @@
 // pca9685_driver.hpp
-#ifndef LAND_DESCRIPTION__PCA9685_DRIVER_HPP_
-#define LAND_DESCRIPTION__PCA9685_DRIVER_HPP_
+#ifndef LAND_V2_DESCRIPTION__PCA9685_DRIVER_HPP_
+#define LAND_V2_DESCRIPTION__PCA9685_DRIVER_HPP_
 
 #include <cstdint>
 #include <string>
 
-namespace land_description
+namespace land_v2_description
 {
 class Pca9685Driver
 {

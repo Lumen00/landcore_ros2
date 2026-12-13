@@ -1,5 +1,5 @@
-#ifndef LAND_DESCRIPTION__MECANUM_SYSTEM_HARDWARE_HPP_
-#define LAND_DESCRIPTION__MECANUM_SYSTEM_HARDWARE_HPP_
+#ifndef LAND_V2_DESCRIPTION__MECANUM_SYSTEM_HARDWARE_HPP_
+#define LAND_V2_DESCRIPTION__MECANUM_SYSTEM_HARDWARE_HPP_
 
 #include <vector>
 #include <algorithm>
@@ -13,7 +13,7 @@
 #include <chrono>
 #include <thread>
 
-namespace land_description
+namespace land_v2_description
 {
     // The plugin inherits from hardware_interface::SystemInterface class.
     class MecanumSystemHardware : public hardware_interface::SystemInterface

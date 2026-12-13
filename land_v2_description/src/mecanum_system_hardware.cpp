@@ -7,7 +7,7 @@
 #include <vector>
 #include <algorithm>
 
-namespace land_description
+namespace land_v2_description
 {
 
 // ---- per-wheel hardware wiring, indexed to match joint order in URDF ----
@@ -417,4 +417,4 @@ void MecanumSystemHardware::encoder_callback(int e, lgGpioAlert_p evt, void * da
 
 #include "pluginlib/class_list_macros.hpp"
 PLUGINLIB_EXPORT_CLASS(
-  land_description::MecanumSystemHardware, hardware_interface::SystemInterface)
+  land_v2_description::MecanumSystemHardware, hardware_interface::SystemInterface)

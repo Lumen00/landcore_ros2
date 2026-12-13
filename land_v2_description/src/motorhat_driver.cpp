@@ -11,7 +11,7 @@
 #include <chrono>
 #include "rclcpp/rclcpp.hpp"
 
-namespace land_description
+namespace land_v2_description
 {
 
 bool Pca9685Driver::open(const std::string & i2c_bus, uint8_t address, double freq_hz)

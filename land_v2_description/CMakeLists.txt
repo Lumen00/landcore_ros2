@@ -8,17 +8,17 @@ find_package(rclcpp REQUIRED)
 find_package(rclcpp_lifecycle REQUIRED)
 
 # Your hardware interface + PCA9685 driver, compiled as one shared library
-add_library(mecanum_system_hardware SHARED
+add_library(mecanum_system_hardware_v2 SHARED
   src/mecanum_system_hardware.cpp
   src/motorhat_driver.cpp
   src/timer.cpp
 )
 
-target_include_directories(mecanum_system_hardware PRIVATE
+target_include_directories(mecanum_system_hardware_v2 PRIVATE
   include
 )
 
-ament_target_dependencies(mecanum_system_hardware
+ament_target_dependencies(mecanum_system_hardware_v2
   hardware_interface
   pluginlib
   rclcpp
@@ -26,14 +26,14 @@ ament_target_dependencies(mecanum_system_hardware
 )
 
 # lgpio isn't an ament package — link it directly
-target_link_libraries(mecanum_system_hardware lgpio)
+target_link_libraries(mecanum_system_hardware_v2 lgpio)
 
 # Register the plugin so pluginlib/controller_manager can find it by name
 pluginlib_export_plugin_description_file(hardware_interface mecanum_hardware_plugin.xml)
 
 
 install(
-  TARGETS mecanum_system_hardware
+  TARGETS mecanum_system_hardware_v2
   DESTINATION lib 
 )
 
