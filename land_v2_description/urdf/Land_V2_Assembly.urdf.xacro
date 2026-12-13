@@ -172,7 +172,7 @@
   <joint name="lidar_joint" type="fixed">
     <parent link="base_link"/>
     <child link="lidar_link"/>
-    <origin rpy="-0.000000 0.000000 0.000000" xyz="0.041800 0.002765 0.094100"/>
+    <origin rpy="-0.000000 0.000000 3.14159" xyz="0.041800 0.002765 0.094100"/>
   </joint>
   <joint name="imu_joint" type="fixed">
     <parent link="base_link"/>
