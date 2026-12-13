@@ -21,8 +21,7 @@ def generate_launch_description():
     c1_launch = IncludeLaunchDescription(
         PathJoinSubstitution([c1_launch_dir, 'sllidar_c1_launch.py']),
         launch_arguments={
-            'frame_id': 'lidar_link',
-            'inverted': 'true'
+            'frame_id': 'lidar_link'
         }.items()
     )
 
