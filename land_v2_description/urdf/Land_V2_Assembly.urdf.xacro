@@ -4,6 +4,11 @@
 <!-- |    EDITING THIS FILE BY HAND IS NOT RECOMMENDED                                 | -->
 <!-- =================================================================================== -->
 <robot name="Land_V2_Assembly">
+  <!-- TO DO: -->
+  <!-- update collision from stls (which are cubes) to round wheels. reset their pose rpy -->
+  <!-- add base_footprint link -->
+  <!-- check ros2_control plugin and parameters -->
+  <!--  -->
   <link name="base_link">
     <inertial>
       <origin rpy="0 0 0" xyz="0.042560 0.002718 -0.030887"/>
@@ -207,6 +212,31 @@
     <axis xyz="0.000000 0.000000 1.000000"/>
     <limit effort="100.0" velocity="1.00"/>
   </joint>
+  <ros2_control name="MecanumHardware" type="system">
+    <hardware>
+      <plugin>land_v2_description/MecanumSystemHardware</plugin>
+    </hardware>
+    <joint name="front_left_wheel_joint">
+      <command_interface name="velocity"/>
+      <state_interface name="velocity"/>
+      <state_interface name="position"/>
+    </joint>
+    <joint name="front_right_wheel_joint">
+      <command_interface name="velocity"/>
+      <state_interface name="velocity"/>
+      <state_interface name="position"/>
+    </joint>
+    <joint name="back_left_wheel_joint">
+      <command_interface name="velocity"/>
+      <state_interface name="velocity"/>
+      <state_interface name="position"/>
+    </joint>
+    <joint name="back_right_wheel_joint">
+      <command_interface name="velocity"/>
+      <state_interface name="velocity"/>
+      <state_interface name="position"/>
+    </joint>
+  </ros2_control>
   <!-- ROS 2 control: generated generic system -->
   <!-- replace with old controls for land v1. -->
   <!-- <ros2_control name="land_v2_system" type="system">
