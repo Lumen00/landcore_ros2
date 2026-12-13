@@ -1,4 +1,4 @@
-<library path="mecanum_system_hardware">
+<library path="mecanum_system_hardware_v2">
   <class name="land_v2_description/MecanumSystemHardware"
          type="land_v2_description::MecanumSystemHardware"
          base_class_type="hardware_interface::SystemInterface">
