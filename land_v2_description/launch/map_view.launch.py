@@ -11,7 +11,7 @@ from launch.event_handlers import OnProcessExit
 import xacro 
 
 def generate_launch_description():
-    land_description_pkg = get_package_share_directory('land_description')
+    land_description_pkg = get_package_share_directory('land_v2_description')
 
     # Get RVIZ2 Launch and yaml config
     default_rviz_config_path = os.path.join(land_description_pkg, 'rviz', 'config_real.rviz')

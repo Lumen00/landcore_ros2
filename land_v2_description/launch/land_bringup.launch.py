@@ -58,7 +58,7 @@ def generate_launch_description():
 
     camera_node = IncludeLaunchDescription(
         PathJoinSubstitution([
-            FindPackageShare('land_description'), 'launch', 'camera_bringup.xml'
+            FindPackageShare('land_v2_description'), 'launch', 'camera_bringup.xml'
         ])
     )
 

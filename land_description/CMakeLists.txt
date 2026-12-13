@@ -37,7 +37,7 @@ pluginlib_export_plugin_description_file(hardware_interface mecanum_hardware_plu
 
 install(
   TARGETS mecanum_system_hardware
-  DESTINATION lib
+  DESTINATION lib 
 )
 
 install(
