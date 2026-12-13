@@ -12,9 +12,9 @@ from launch_ros.substitutions import FindPackageShare
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 
 def generate_launch_description():
-    urdf_path = os.path.join(get_package_share_directory('land_description'), 'urdf', 'Land_V2_Assembly.urdf.xacro')
-    controllers_yaml = os.path.join(get_package_share_directory('land_description'), 'config', 'controllers.yaml')
-    land_description_pkg = get_package_share_directory('land_description')
+    urdf_path = os.path.join(get_package_share_directory('land_v2_description'), 'urdf', 'Land_V2_Assembly.urdf.xacro')
+    controllers_yaml = os.path.join(get_package_share_directory('land_v2_description'), 'config', 'controllers.yaml')
+    land_description_pkg = get_package_share_directory('land_v2_description')
 
     # Import LiDAR launch for C1.
     c1_launch_dir = PathJoinSubstitution([FindPackageShare('sllidar_ros2'), 'launch'])
