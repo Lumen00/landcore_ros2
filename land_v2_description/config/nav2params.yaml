@@ -110,10 +110,10 @@ controller_server:
       vx_std: 0.2
       vy_std: 0.2
       wz_std: 0.2
-      vx_max: 1.0
-      vx_min: -1.0
-      vy_max: 1.0
-      vy_min: -1.0
+      vx_max: 0.5
+      vx_min: -0.5
+      vy_max: 0.5
+      vy_min: -0.5
       wz_max: 3.5
       iteration_count: 1
       prune_distance: 1.7
@@ -372,8 +372,8 @@ velocity_smoother:
     stamp_smoothed_velocity_with_smoothing_time: false
     scale_velocities: true
     feedback: "CLOSED_LOOP"
-    max_velocity: [1.0, 1.0, 3.5]
-    min_velocity: [-1.0, -1.0, -3.5]
+    max_velocity: [0.5, 0.5, 3.5]
+    min_velocity: [-0.5, -0.5, -3.5]
     max_accel: [2.0, 2.0, 5.0]
     max_decel: [-2.0, -2.0, -5.0]
     odom_topic: "/odometry/filtered"
