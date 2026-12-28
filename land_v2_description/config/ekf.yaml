@@ -36,12 +36,12 @@ ekf_filter_node:
         odom0_config: [false, false, false,     # XYZ
                       false, false, false,      # RPY
                       true, true, false,        # XYZ Velocity
-                      false, false, true,       # RPY Velocity
+                      false, false, false,       # RPY Velocity
                       false, false, false]      # XYZ Acceleration
 
         imu0: /imu/data_raw
         imu0_config: [false, false, false,
                       true, true, false,
                       false, false, false,
-                      false, false, false,
+                      false, false, true,
                       false, false, false]
